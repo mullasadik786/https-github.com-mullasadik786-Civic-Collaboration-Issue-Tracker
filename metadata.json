@@ -1,0 +1,6 @@
+{
+  "name": "Civic Collaboration & Issue Tracker",
+  "description": "A comprehensive platform that enables citizens to identify, report, validate, track, and resolve community issues using intelligent AI categorization, collaborative voting, automated action plans, and detailed PDF summaries.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

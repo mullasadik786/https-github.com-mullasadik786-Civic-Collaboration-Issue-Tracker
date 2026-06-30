@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;900&family=JetBrains+Mono:wght@500;800&family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base style resets and beautiful utility classes for neo-brutalism */
+body {
+  background-color: #fcfcfc;
+  color: #121212;
+  font-family: var(--font-sans);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark body {
+  background-color: #0b0f17;
+  color: #f1f5f9;
+}
+
+/* Beautiful custom outline-shadow utility for cards */
+.brutalist-card {
+  background-color: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0px;
+  box-shadow: 6px 6px 0px 0px #000000;
+  transition: all 0.15s ease-in-out;
+}
+
+.brutalist-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+html.dark .brutalist-card {
+  background-color: #121824;
+  border-color: #f1f5f9;
+  box-shadow: 6px 6px 0px 0px #f1f5f9;
+}
+
+html.dark .brutalist-card:hover {
+  box-shadow: 8px 8px 0px 0px #f1f5f9;
+}
+
+.brutalist-btn {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 0px;
+  box-shadow: 4px 4px 0px 0px #000000;
+  font-weight: 900;
+  text-transform: uppercase;
+  transition: all 0.1s ease-in-out;
+}
+
+.brutalist-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #000000;
+  background-color: #1a1a1a;
+}
+
+.brutalist-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px 0px #000000;
+}
+
+html.dark .brutalist-btn {
+  background-color: #f1f5f9;
+  color: #000000;
+  border-color: #ffffff;
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
+
+html.dark .brutalist-btn:hover:not(:disabled) {
+  background-color: #cbd5e1;
+  box-shadow: 5px 5px 0px 0px #ffffff;
+}
+
+html.dark .brutalist-btn:active:not(:disabled) {
+  box-shadow: 1px 1px 0px 0px #ffffff;
+}
+
+.brutalist-btn-alt {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 0px;
+  box-shadow: 4px 4px 0px 0px #000000;
+  font-weight: 900;
+  text-transform: uppercase;
+  transition: all 0.1s ease-in-out;
+}
+
+.brutalist-btn-alt:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px 0px #000000;
+  background-color: #f3f4f6;
+}
+
+.brutalist-btn-alt:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px 0px #000000;
+}
+
+html.dark .brutalist-btn-alt {
+  background-color: #121824;
+  color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
+
+html.dark .brutalist-btn-alt:hover:not(:disabled) {
+  background-color: #1e293b;
+  box-shadow: 5px 5px 0px 0px #ffffff;
+}
+
+html.dark .brutalist-btn-alt:active:not(:disabled) {
+  box-shadow: 1px 1px 0px 0px #ffffff;
+}
+
+.brutalist-input {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 0px;
+  color: #121212;
+  transition: all 0.15s ease-in-out;
+}
+
+.brutalist-input:focus {
+  outline: none;
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+html.dark .brutalist-input {
+  background-color: #1e293b;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+html.dark .brutalist-input:focus {
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
+
+/* Custom scrollbars matching the theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+  border-left: 2px solid #000000;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #121824;
+  border-left-color: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000000;
+  border: 2px solid #ffffff;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-color: #121824;
+}
